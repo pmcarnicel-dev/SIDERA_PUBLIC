@@ -1,0 +1,40 @@
+# Secretos y credenciales (NUNCA versionar)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+credentials.json
+token.json
+secrets/
+
+# Entornos, cachés y dependencias
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Temporales y archivos de sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+~$*
+
+# Configuración local de Obsidian / IDEs (opcional mantener local)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Binarios multimedia pesados accidentales (van al almacén externo definido en wiki/entorno-y-formatos.md)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.zip
+*.tar.gz
